@@ -15,7 +15,7 @@
         <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=16&pause=1200&color=7AA2F7&vCenter=true&width=440&lines=Software+Engineer+%26+AI+Integrator;Published+IEEE+Researcher+%5BICAUC+'26%5D;Full-Stack+%7C+TypeScript+%7C+Python;Winner+%40+GrowthX+Buildathon;Nightwing+Protocol+Activated" alt="Typing SVG" />
       </p>
       <p>
-        6th-semester B.Tech in <b>AI &amp; Data Science</b> at VIPS-TC, New Delhi.<br>
+        7th-semester B.Tech in <b>AI &amp; Data Science</b> at VIPS-TC, New Delhi.<br>
         Bridging applied machine learning research with scalable, production-grade web systems and developer tools.
       </p>
       <p>
