@@ -84,7 +84,7 @@
 <div align="center">
   <p>
     <a href="https://linkedin.com/in/mdmoinakhtar"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
-    <a href="https://x.com/___moinn_"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
+    <a href="https://x.com/moincrafted"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
     <a href="https://github.com/MDMOINAKHTARR/Portfolio"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&logo=safari&logoColor=white" /></a>
     <a href="https://leetcode.com/__moinn_"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" /></a>
     <a href="mailto:mohdmoinakhtar081@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
